@@ -1,0 +1,6 @@
+/vendor/
+/uploads/
+/config/db.php
+.env
+composer.lock
+.DS_Store
